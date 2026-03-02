@@ -1,0 +1,97 @@
+=== PAGE 1 ===
+Internship
+Program
+
+=== PAGE 2 ===
+Company
+Background
+Syntecxhub is a forward-thinking company
+that bridges learning with practical
+experience. We provide internship projects
+across exciting fields like Web Development,
+UI/UX Design, Frontend & Backend
+Development, Data Science, and more,
+helping students gain real-world skills.
+Our internships offer mentorship, hands-on
+tasks, and exposure to live projects, enabling
+students to enhance their knowledge, build
+confidence, and prepare for successful careers.
+
+=== PAGE 3 ===
+DATA
+Science
+
+=== PAGE 4 ===
+Instructions
+Share your internship status on LinkedIn
+and mention @Syntecxhub.
+Upload your entire source code to GitHub,
+creating a repository named:
+Syntecxhub_Project_Name.
+You will receive weekly tasks that must be
+completed and submitted via the
+Submission Form within the given time.
+you are required to complete at least one
+project. Completing multiple projects is
+optional but highly encouraged, as it
+demonstrates initiative and a deeper
+interest in learning.
+
+=== PAGE 5 ===
+Project - 1
+Time series & category charts
+Plot sales over time (line charts) and
+monthly/quarterly aggregation.
+Use bar charts to compare categories and pie
+charts for share.
+Save charts to PNG and export a short
+summary.
+Discuss chart choice and label/legend/axis
+formatting.
+Example : Link 1, Link 2
+
+=== PAGE 6 ===
+Project - 2
+Statistical plots & distribution analysis
+Draw histograms, KDEs and boxplots to inspect
+distributions.
+Compare distributions across groups (e.g., region
+A vs B).
+Detect outliers and comment on skewness /
+spread.
+Export plots and a one-paragraph interpretation.
+Example : Link
+
+=== PAGE 7 ===
+Project - 3
+Correlation heatmap & pairwise relationships
+Compute Pearson correlations between numeric
+features.
+Visualize as heatmap (mask upper triangle, annotate
+values).
+Use pairplots / scatter matrix for key variable pairs.
+Summarize strongest positive/negative
+relationships.
+Example : Link
+
+=== PAGE 8 ===
+Submission
+Details
+Each task consists of Completing all assigned Please ensure that all
+three projects. Every weekly tasks is mandatory to completed projects are
+intern is required to successfully finish the submitted through the
+internship. If an intern fails to official Submission Form
+complete and submit
+complete the required to confirm your successful
+at least one project
+projects, the internship will be participation in the
+from each task.
+considered incomplete, and internship program.
+the certificate will not be
+issued.
+
+=== PAGE 9 ===
+Thank
+You.
+Get In Touch With Us
++91 63937 80295 info@syntecxhub.com www.syntecxhub.com

@@ -1,0 +1,83 @@
+================================================================================
+  CHART SUMMARY — Time Series & Category Charts
+  Project 1 | Data Science Week 2 | Syntecxhub Internship
+================================================================================
+
+DATASET OVERVIEW
+----------------
+• Source       : Synthetic sales data for the year 2024
+• Rows         : 7,320 (daily records × 5 categories × 4 regions)
+• Columns      : Date, Product_Category, Region, Units_Sold, Unit_Price, Revenue
+• Total Revenue: ₹15,580,517.33
+
+CHART CHOICES & RATIONALE
+--------------------------
+
+1. Daily Sales Trend (Line Chart)
+   → A line chart is the natural choice for time-series data because it
+     highlights the temporal ordering and makes trends, seasonality, and
+     anomalies immediately visible.  A 7-day rolling average is overlaid
+     to smooth out daily noise and reveal the underlying trend.
+
+2. Monthly Sales by Category (Multi-Line Chart)
+   → Multiple lines on the same axes let us compare each category's monthly
+     trajectory side by side.  Distinct colours and markers make it easy to
+     track individual categories while still seeing relative performance.
+
+3. Quarterly Revenue (Line Chart with Annotations)
+   → Quarterly aggregation removes daily fluctuations and shows the broader
+     seasonal pattern.  Data-point annotations give the exact figures at a
+     glance without requiring the reader to estimate from the y-axis.
+
+4. Revenue by Category (Bar Chart)
+   → Bar charts are ideal for comparing discrete categories.  Sorted bars
+     (highest to lowest) guide the eye intuitively.  Value labels on top
+     eliminate ambiguity.
+
+5. Region × Category Grouped Bar Chart
+   → A grouped bar chart reveals how each category performs across regions.
+     Grouping by region (x-axis) with colour-coded category bars lets
+     readers make both within-region and across-region comparisons.
+
+6. Category Revenue Share (Pie Chart)
+   → A pie chart effectively communicates part-to-whole relationships when
+     there are fewer than 7 slices.  Percentage labels make each category's
+     contribution instantly clear.
+
+7. Region Revenue Share (Pie Chart)
+   → Similarly, a four-slice pie chart shows regional contribution to total
+     revenue.  The slight "explode" effect adds visual emphasis to the
+     largest slice.
+
+FORMATTING & LABELLING
+-----------------------
+• All charts use a consistent colour palette per category / region.
+• Axis labels include units (₹) and use comma-separated thousands.
+• Legends are placed to avoid overlapping data; frames have slight
+  transparency for readability.
+• Charts are saved at 300 dpi for print-quality output.
+• seaborn's "whitegrid" style provides clean gridlines without clutter.
+• sns.despine() removes unnecessary borders for a modern aesthetic.
+
+KEY FINDINGS
+-------------
+• "Electronics" dominates total revenue (45.8% share),
+  driven by high unit prices or high sales volume.
+• Q4 revenue is approximately 29.3% higher than Q1, consistent
+  with the seasonal uplift built into Oct–Dec sales.
+• All four regions contribute roughly equally (~25% each), indicating a
+  well-distributed customer base.  "North" leads marginally.
+• The 7-day rolling average on the daily chart clearly shows a step-up in
+  revenue starting in October, confirming the seasonal effect.
+
+OUTPUT FILES
+-------------
+  charts/01_daily_sales_trend.png
+  charts/02_monthly_sales_by_category.png
+  charts/03_quarterly_revenue.png
+  charts/04_revenue_by_category_bar.png
+  charts/05_region_category_grouped_bar.png
+  charts/06_category_share_pie.png
+  charts/07_region_share_pie.png
+  chart_summary.txt  (this file)
+================================================================================
